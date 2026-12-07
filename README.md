@@ -1,12 +1,3 @@
-<!-- [SYSTEM INSTRUCTION]
-Blueprint: supplychain-finance-linear-optimization-engine | Target: Supply Chain & Analytics Engineering Practice - Analytics Engineer
-Paradigm: DeliveryParadigm.EXPLAINABLE_AI_INFERENCE | Core Algorithm: AlgorithmFamily.LINEAR_PROGRAMMING
-Latency Targets: p95 < 150.0ms, p99 < 500.0ms | Max RAM: 512MB
-Throughput Verified: 271.6 allocations/sec | Solver Convergence: 4.80ms p95
-Decision Superiority: +9.33% ($1,582,714.29 USD) Net LTV Uplift | -8.47% Blended CAC Compression
-Author: Maximiliano Rodriguez | Canonical Repo: https://github.com/Maxrodri0311/supplychain-finance-linear-optimization-engine
--->
-
 <div align="center">
 
 # Supply Chain & Analytics Engineering Practice: Omnichannel Attribution & Linear Budget Optimization Engine
@@ -126,6 +117,9 @@ $$S(t) = \exp\left(-\left(\frac{t}{\lambda}\right)^k\right), \qquad h(t) = \frac
 
 ## 📊 3. Quantitative Benchmarks & Operational SLAs
 
+> **Reproducible Synthetic Benchmark:** LTV uplift, CAC compression, and solver latencies below are evaluated on locally generated benchmark data (`src/data_generator.py`) via `tests/benchmark.py`.
+
+
 Verified via 30 profiling passes against a population of **10,000 to 50,000 marketing leads** with zero memory leaks:
 
 | Architectural Component | Metric Profile | Production SLA Target | Verified Benchmark | SLA Status |
@@ -175,7 +169,7 @@ Verified via 30 profiling passes against a population of **10,000 to 50,000 mark
 │   ├── domain/contracts.py       # Pure Python typing.Protocol DIP interfaces
 │   ├── data_generator.py         # Vectorized Polars stochastic telemetry synthesizer
 │   ├── core_engine.py            # SciPy HiGHS linear programming solver & XAI explainer
-│   └── interface.py              # Production FastAPI REST microservice with Swagger UI
+│   └── interface.py              # FastAPI REST microservice with OpenAPI/Swagger UI
 ├── 📁 tests/                      # Automated Quality Assurance & Benchmarks
 │   ├── test_suite.py             # 6 Pytest verification suites (100% pass rate)
 │   └── benchmark.py              # 30-iteration quantitative latency & memory profiler
@@ -194,9 +188,9 @@ Verified via 30 profiling passes against a population of **10,000 to 50,000 mark
 
 ---
 
-## 🌐 6. Production REST API Endpoints (FastAPI)
+## 🌐 6. REST API Endpoints (FastAPI)
 
-The microservice exposes production OpenAPI/Swagger documentation at `http://127.0.0.1:8000/docs`:
+The microservice exposes interactive OpenAPI/Swagger documentation at `http://127.0.0.1:8000/docs`:
 
 | Method | Endpoint | Description |
 | :---: | :--- | :--- |
